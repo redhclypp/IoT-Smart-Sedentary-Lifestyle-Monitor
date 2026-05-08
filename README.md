@@ -1,4 +1,4 @@
-# README — IoT Smart Sedentary Lifestyle Monitor
+# IoT Smart Sedentary Lifestyle Monitor
 
 ````md
 # IoT Smart Sedentary Lifestyle Monitor
@@ -30,7 +30,6 @@ A web-based IoT monitoring system designed to help users track sedentary behavio
 - MySQL
 
 ### Other Tools
-- Firebase
 - ESP/IoT Integration
 
 ## 👩‍💻 My Role
@@ -42,10 +41,6 @@ Responsibilities:
 - Built responsive and interactive interfaces
 - Managed database integration and application logic
 - Collaborated with team members for IoT system integration
-
-## 📷 Preview
-
-Add your project screenshots here.
 
 ## ⚙️ Installation
 
@@ -72,7 +67,7 @@ Contributions, feedback, and suggestions are always welcome.
 
 ## 📬 Contact
 
-LinkedIn: add your linkedin here
+LinkedIn: www.linkedin.com/in/meysya-indah-calista-putri-5363bb322
 GitHub: [https://github.com/redhclypp](https://github.com/redhclypp)
 
 ````
