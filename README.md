@@ -68,8 +68,7 @@ Contributions, feedback, and suggestions are always welcome.
 ## 📬 Contact
 
 LinkedIn: www.linkedin.com/in/meysya-indah-calista-putri-5363bb322
+
 GitHub: [https://github.com/redhclypp](https://github.com/redhclypp)
 
 ````
-
----
